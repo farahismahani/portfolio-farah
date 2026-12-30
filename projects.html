@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Projects | Farah Ismahani</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="vendor/aos/aos.css" rel="stylesheet">
+  <link href="vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Personal
+  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
+  * Updated: Nov 04 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+
+  <style>
+    .pj-intro{text-align:center;margin-bottom:10px}
+    .pj-intro p{opacity:.85;font-size:15px}
+    .pj-gh{display:inline-flex;gap:8px;align-items:center;margin-top:6px}
+    .pj-card{--pj-blue:#4d5b8c;--pj-pale:#a0b6d0;background:#f5f7fa;color:var(--pj-blue);border-radius:18px;padding:22px 20px 18px;height:100%;display:flex;flex-direction:column;overflow:hidden}
+    .pj-card .swiper{width:100%;flex:1;padding-bottom:26px}
+    .pj-slide{min-height:500px;display:flex;flex-direction:column}
+    .pj-title{font-family:var(--heading-font);font-weight:800;font-size:26px;line-height:1.15;color:var(--pj-blue);text-align:center;margin:6px 0 16px}
+    .pj-box{border:2px solid var(--pj-blue);border-radius:22px;padding:18px 18px 14px;flex:1;font-size:13.5px;line-height:1.55}
+    .pj-box h4{font-size:19px;font-weight:700;text-align:center;color:var(--pj-blue);margin:0 0 2px}
+    .pj-box h5{font-size:14px;font-weight:700;color:var(--pj-blue);margin:8px 0 2px}
+    .pj-box ul{padding-left:18px;margin:6px 0 10px}
+    .pj-box li{margin-bottom:3px}
+    .pj-role{text-align:center;font-size:12px;margin-bottom:10px;opacity:.85}
+    .pj-shot{display:block;width:100%;height:auto;margin-top:10px;border-radius:8px}
+    .pj-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font-size:12px}
+    .pj-who{display:flex;align-items:center;gap:8px}
+    .pj-who img{width:30px;height:30px;border-radius:50%;object-fit:cover;border:2px solid var(--pj-blue)}
+    .pj-who span{display:flex;flex-direction:column;line-height:1.15}
+    .pj-who strong{font-weight:500;font-size:13px}
+    .pj-who small{font-size:10px}
+    .pj-swipe{font-size:12px}
+    .pj-actions{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:6px;min-height:36px;align-items:center}
+    .pj-btn{background:var(--pj-blue);color:#fff;border-radius:50px;padding:7px 16px;font-size:13px;display:inline-flex;gap:6px;align-items:center}
+    .pj-btn:hover{background:var(--pj-pale);color:var(--pj-blue)}
+    .pj-note{font-size:12px;opacity:.75}
+    .pj-card .swiper-pagination-bullet{background:var(--pj-blue);opacity:.35}
+    .pj-card .swiper-pagination-bullet-active{opacity:1}
+    .pj-tech{background:#4d5b8c;color:#fff;border-radius:18px;text-align:center;padding:26px 18px;margin-top:8px}
+    .pj-tech h3{font-size:20px;color:#fff;margin-bottom:6px}
+    .pj-tech p{margin:0;font-weight:600;letter-spacing:.3px}
+    .pj-box{display:flex;flex-direction:column}
+    .pj-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:12px;justify-content:center}
+    .pj-chips span{font-size:11.5px;padding:3px 12px;border-radius:50px;border:1px solid var(--pj-blue);color:var(--pj-blue)}
+    .pj-box ul + .pj-shot{margin-top:8px}
+    .pj-shot + .pj-chips{margin-top:12px}
+    .pj-slide.pj-compact{min-height:320px}
+    .pj-group{font-size:22px;font-weight:700;margin:40px 0 18px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.12)}
+    .pj-desc{font-size:13px;margin:0 0 6px}
+    .pj-meta{font-size:12px;opacity:.85;margin:10px 0 0;line-height:1.6}
+    .pj-slide.pj-compact{min-height:0}
+    /* ---- dark minimal card theme (overrides) ---- */
+    .pj-card{--pj-blue:#e8e8e8;--pj-pale:var(--accent-color);background:#111;color:#d9d9d9;border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:22px;transition:border-color .25s,transform .25s}
+    .pj-card:hover{border-color:var(--accent-color);transform:translateY(-3px)}
+    .pj-slide,.pj-slide.pj-compact{min-height:0}
+    .pj-title{text-align:left;font-size:21px;font-weight:700;color:#fff;margin:0 0 14px}
+    .pj-box,.pj-box-tall{border:0;border-radius:0;padding:0;font-size:13.5px;line-height:1.65}
+    .pj-box h4{text-align:left;font-size:11.5px;text-transform:uppercase;letter-spacing:1.4px;color:var(--accent-color);font-weight:600;margin:0 0 4px}
+    .pj-box h5{color:#fff;font-size:13.5px}
+    .pj-role{text-align:left;font-size:12.5px;opacity:.7;margin-bottom:10px}
+    .pj-desc{opacity:.9}
+    .pj-shot{background:#fff;padding:6px;border-radius:12px;margin-top:12px}
+    .pj-meta{color:#a8a8a8}
+    .pj-chips{justify-content:flex-start}
+    .pj-chips span{color:var(--accent-color);border-color:rgba(15,163,160,.4);background:rgba(15,163,160,.08)}
+    .pj-foot{display:none}
+    .pj-actions{justify-content:flex-start;margin-top:12px}
+    .pj-btn{background:transparent;color:var(--accent-color);border:1px solid var(--accent-color)}
+    .pj-btn:hover{background:var(--accent-color);color:#000}
+    .pj-note{color:#a8a8a8}
+    .pj-card .swiper{padding-bottom:30px}
+    .pj-card .swiper-pagination-bullet{background:#fff;opacity:.35}
+    .pj-card .swiper-pagination-bullet-active{background:var(--accent-color);opacity:1}
+    .pj-tech{background:#111;border:1px solid rgba(255,255,255,.1)}
+    .pj-group{font-size:15px;text-transform:uppercase;letter-spacing:2px;color:var(--accent-color);border-bottom-color:rgba(255,255,255,.1)}
+    .pj-shot{background:transparent;padding:0;border-radius:0;margin-top:14px}
+  </style>
+</head>
+
+<body class="about-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="img/logo.png" alt=""> -->
+        <h1 class="sitename">Farah Ismahani</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1>Projects</h1>
+              <p class="mb-0">Personal and coursework builds from Cognitive Science, plus the client projects I have worked on. Swipe through each build for a quick preview, then jump to GitHub for the code.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Projects</li>
+          </ol>
+        </div>
+      </nav>
+    </div><!-- End Page Title -->
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+
+        <div class="pj-intro" data-aos="fade-up">
+          <p>Among all projects I&rsquo;ve built, these are the ones that stuck, challenged me, and unexpectedly became my favourites.</p>
+          <a class="pj-gh" href="https://github.com/farahismahani" target="_blank" rel="noopener"><i class="bi bi-github"></i> See all repositories on GitHub (github.com/farahismahani)</a>
+        </div>
+
+        <h3 class="pj-group" data-aos="fade-up">Personal &amp; Coursework Projects</h3>
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="trombol">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">Trombol Paradise Beach App</h3>
+                <div class="pj-box"><h4>Coursework Project &middot; KMK 3433 Mobile Computing</h4><p class="pj-role">Role: Project Lead &amp; Full-Stack Developer</p>
+                <p class="pj-desc">A dual-role mobile app for Kampung Trombol tourism: customers browse and book services, while admins manage listings through a separate dashboard.</p>
+                <ul><li>Customers: browse packages, homestays and food; real-time booking with date/time slot; registration, login and forgot password</li><li>Admins: upload, edit and delete listings (with images and price); view bookings from Firestore in real time; role-based access with Firebase Auth</li></ul>
+                <img src="img/projects/trombol-hq.png" alt="Trombol Paradise Beach app screens" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Platform:</strong> Android (Flutter SDK)<br><strong>Backend:</strong> Firebase Auth + Firestore</p>
+                <div class="pj-chips"><span>Flutter</span><span>Firebase</span><span>Firestore</span></div></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://github.com/Nawalnz/trombol_apk" target="_blank" rel="noopener"><i class="bi bi-github"></i> View on GitHub</a></div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="museum">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">Borneo Museum Ticketing System</h3>
+                <div class="pj-box"><h4>Coursework Project &middot; KMK 3393 Web Programming</h4><p class="pj-role">Role: Project Lead &amp; Full-Stack Developer</p>
+                <p class="pj-desc">A responsive ticket booking web app with a secure admin panel, designed to manage visitors, slots and reservations at the museum.</p>
+                <ul><li>Public: ticket booking with time slot selection, real-time seat availability, light/dark mode toggle</li><li>Admin: secure login with role-based access; add, update and delete ticket slots; view and manage booking records</li></ul>
+                <img src="img/projects/museum-hq.png" alt="Borneo Museum ticketing website on laptops" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Platform:</strong> Desktop web<br><strong>Backend:</strong> Laravel 10 + MySQL</p>
+                <div class="pj-chips"><span>Laravel</span><span>MySQL</span><span>Bootstrap</span></div></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://github.com/farahismahani/borneoMuseum-ticketing-system" target="_blank" rel="noopener"><i class="bi bi-github"></i> View on GitHub</a></div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="matlab">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">MATLAB Image Processing &amp; Deep Learning GUI</h3>
+                <div class="pj-box"><h4>Coursework Project &middot; KMK 3483 Computer Vision</h4><p class="pj-role">Role: Project Lead &amp; Full-Stack Developer</p>
+                <p class="pj-desc">A standalone desktop GUI app for experimenting with image enhancement, object detection and deep learning denoising, using real-world test images and webcam input.</p>
+                <ul><li>Image tools: grayscale loader, edge detection (Sobel, Canny), histogram equalization, contrast tuning</li><li>Object detection: circle and line detection using Hough Transform</li><li>Deep learning: denoise images with a trained CAN model and compare original, noisy and enhanced output</li></ul>
+                <img src="img/projects/matlab-hq.png" alt="MATLAB image processing GUI screens" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Platform:</strong> Desktop (MATLAB App Designer)</p>
+                <div class="pj-chips"><span>MATLAB</span><span>Hough Transform</span><span>CAN</span></div></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://github.com/farahismahani/MATLAB-imageProcessing-project" target="_blank" rel="noopener"><i class="bi bi-github"></i> View on GitHub</a></div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="fcshdscape">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">FCSHDscape Navigation App</h3>
+                <div class="pj-box"><h4>Coursework Project &middot; KMK 2333 Smart System Analysis and Design</h4><p class="pj-role">Role: Project Lead &amp; Full-Stack Developer</p>
+                <p class="pj-desc">A mobile guidebook app that digitizes faculty guidebook access for UNIMAS students.</p>
+                <ul><li>UI built in Thunkable, with Firebase Authentication for secure login</li><li>Dynamic content managed with Airtable</li><li>Features include facility reservations and academic info for the Faculty of Cognitive Sciences &amp; Human Development (FCSHD)</li></ul>
+                
+                <p class="pj-meta"><strong>Platform:</strong> Mobile (Thunkable)<br><strong>Backend:</strong> Firebase + Airtable</p>
+                <div class="pj-chips"><span>Thunkable</span><span>Firebase Auth</span><span>Airtable</span></div></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://github.com/farahismahani/FCSHDscape-app" target="_blank" rel="noopener"><i class="bi bi-github"></i> View on GitHub</a></div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="cookeasy">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">CookEasy Assistive Cooking App</h3>
+                <div class="pj-box"><h4>Final Year Project &middot; KMK 3103 &amp; KMK 3104 (UNIMAS)</h4><p class="pj-role">Role: Project Lead &amp; Full-Stack Developer</p>
+                <p class="pj-desc">An assistive mobile app supporting non-verbal individuals with autism in learning basic cooking skills.</p>
+                <ul><li>PECS-inspired visual task cards, offline daily routines, caregiver/learner roles and an interactive quiz module</li><li>Companion showcase website built with Bootstrap Studio and GitHub Pages</li></ul>
+                <img src="img/projects/cookeasy-hq.png" alt="CookEasy website and app code on laptops" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Platform:</strong> Android (Flutter)<br><strong>Backend:</strong> Firebase</p>
+                <div class="pj-chips"><span>Flutter</span><span>Firebase</span><span>Bootstrap Studio</span><span>GitHub Pages</span></div></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://github.com/farahismahani/CookEasy-app" target="_blank" rel="noopener"><i class="bi bi-github"></i> App</a><a class="pj-btn" href="https://github.com/farahismahani/CookEasy-website" target="_blank" rel="noopener"><i class="bi bi-github"></i> Website</a></div>
+            </article>
+          </div>
+        </div>
+
+        <h3 class="pj-group" data-aos="fade-up">Client Projects</h3>
+        <div class="row gy-4 justify-content-center">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="delimaflix">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">DELIMaFlix 2.0</h3>
+                <div class="pj-box"><h4>Client Project</h4><p class="pj-role">Role: System Analyst Intern</p>
+                <p class="pj-desc">Smart repository management system for KPM.</p>
+                <ul><li>Software documentation</li><li>UI/UX enhancement (copywriting)</li></ul>
+                <img src="img/projects/client-delimaflix.png" alt="DELIMaFlix 2.0 screens" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Client:</strong> Kementerian Pendidikan Malaysia (KPM) &ndash; BSTP<br><strong>Project period:</strong> Aug 2023 &ndash; Aug 2025 (completed)</p>
+                <div class="pj-chips"><span>Documentation</span><span>UI/UX</span><span>Copywriting</span></div></div>
+                <div class="pj-foot"><span class="pj-who"><img src="img/frhismahani.jpg" alt=""><span><strong>farah ismahani</strong><small>project analyst</small></span></span></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://delimaflix.moe.gov.my/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live site</a></div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="delima">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">DELIMa 3.0</h3>
+                <div class="pj-box"><h4>Client Project</h4><p class="pj-role">Role: Project Analyst</p>
+                <p class="pj-desc">Upgrade of the KPM-DELIMa (Digital Educational Learning Initiative Malaysia) learning platform.</p>
+                <ul><li>Prepared the QA team for training</li></ul>
+                <img src="img/projects/client-delima3.png" alt="DELIMa 3.0 screens" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Client:</strong> Kementerian Pendidikan Malaysia (KPM) &ndash; BSTP<br><strong>Project period:</strong> Jan 2025 &ndash; Dec 2027 (ongoing)</p>
+                <div class="pj-chips"><span>QA</span><span>Training</span></div></div>
+                <div class="pj-foot"><span class="pj-who"><img src="img/frhismahani.jpg" alt=""><span><strong>farah ismahani</strong><small>project analyst</small></span></span></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://d3.delima.edu.my/landing" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live site</a></div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="heal">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">HEaL (LHDN)</h3>
+                <div class="pj-box"><h4>Client Project</h4><p class="pj-role">Role: Project Analyst</p>
+                <p class="pj-desc">HASiL Event and Learning Portal, part of the Taxeduzone Hasil system.</p>
+                <ul><li>End-to-end project analysis</li><li>Delivery coordination</li><li>Training</li></ul>
+                <img src="img/projects/client-heal.png" alt="HEaL (LHDN) screens" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Client:</strong> Lembaga Hasil Dalam Negeri Malaysia (LHDN)<br><strong>Project period:</strong> Sep 2025 &ndash; Aug 2028 (ongoing)</p>
+                <div class="pj-chips"><span>Analysis</span><span>Delivery</span><span>Training</span></div></div>
+                <div class="pj-foot"><span class="pj-who"><img src="img/frhismahani.jpg" alt=""><span><strong>farah ismahani</strong><small>project analyst</small></span></span></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://heal.hasil.gov.my/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live site</a></div>
+            </article>
+          </div>
+
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" id="kemas">
+            <article class="pj-card">
+              <div class="pj-slide pj-compact">
+                <h3 class="pj-title">KEMAS EduCeria</h3>
+                <div class="pj-box"><h4>Client Project</h4><p class="pj-role">Role: Project Analyst</p>
+                <p class="pj-desc">Tabika (kindergarten) management system.</p>
+                <ul><li>Requirements</li><li>Prepared the QA team for training</li></ul>
+                <img src="img/projects/client-kemas.png" alt="KEMAS EduCeria screens" class="pj-shot" loading="lazy">
+                <p class="pj-meta"><strong>Client:</strong> Jabatan Kemajuan Masyarakat (KEMAS)<br><strong>Project period:</strong> Nov 2025 &ndash; Oct 2027 (ongoing)</p>
+                <div class="pj-chips"><span>Requirements</span><span>QA</span><span>Training</span></div></div>
+                <div class="pj-foot"><span class="pj-who"><img src="img/frhismahani.jpg" alt=""><span><strong>farah ismahani</strong><small>project analyst</small></span></span></div>
+              </div>
+              <div class="pj-actions"><a class="pj-btn" href="https://ceria.kemas.gov.my/" target="_blank" rel="noopener"><i class="bi bi-box-arrow-up-right"></i> Live site</a></div>
+            </article>
+          </div>
+        </div>
+
+
+        <div class="pj-tech" data-aos="fade-up">
+          <h3>Tools &amp; Tech</h3>
+          <p>Some of the tools I used along the way:</p>
+          <p class="mt-2">Flutter &middot; Firebase &middot; Laravel &middot; MATLAB &middot; C++ &middot; Python &middot; MySQL</p>
+        </div>
+
+      </div>
+    </section><!-- /Projects Section -->
+
+  </main>
+
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <h3 class="sitename">Farah Ismahani</h3>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://www.linkedin.com/in/farah-ismahani/"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/farahismahani"><i class="bi bi-github"></i></a>
+          <a href="https://pin.it/25z49n5t5"><i class="bi bi-pinterest"></i></a>
+      </div>
+      <div class="container">
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/php-email-form/validate.js"></script>
+  <script src="vendor/aos/aos.js"></script>
+  <script src="vendor/typed.js/typed.umd.js"></script>
+  <script src="vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>

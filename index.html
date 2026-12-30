@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Farah Ismahani</title>
+  <meta name="description" content="Nur Farah Ismahani - Project Analyst and freelance full-stack engineer (Flutter, Laravel, Firebase).">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="vendor/aos/aos.css" rel="stylesheet">
+  <link href="vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Personal
+  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
+  * Updated: Nov 04 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  <style>
+    .hero .hp-eyebrow{display:block;font-size:15px;letter-spacing:3px;text-transform:uppercase;opacity:.85;margin-bottom:6px;text-shadow:0 2px 12px rgba(0,0,0,.6)}
+    .hero h2{text-shadow:0 2px 18px rgba(0,0,0,.6);font-size:clamp(40px,5.2vw,64px);margin-bottom:10px}
+    .hero .hp-actions{margin-top:26px}
+    .hero .hp-avail{margin-top:18px}
+    .hero p{text-shadow:0 2px 12px rgba(0,0,0,.6)}
+    .hero p.hp-lead{font-size:17px;max-width:520px;margin:14px 0 0;opacity:.9}
+    .hp-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+    .hero .hp-actions{justify-content:flex-start}
+    .hero .container{text-align:left}
+    .hp-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 26px;border-radius:50px;font-size:15px;font-weight:500;background:#fff;color:#111;transition:.25s}
+    .hp-btn:hover{background:var(--accent-color);color:#000}
+    .hp-btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.55)}
+    .hp-btn-ghost:hover{background:#fff;color:#111;border-color:#fff}
+    .hp-avail{display:inline-flex;align-items:center;gap:10px;margin-top:22px;padding:7px 16px;border-radius:50px;border:1px solid rgba(255,255,255,.25);background:rgba(0,0,0,.35);backdrop-filter:blur(4px);font-size:13px;color:#fff}
+    .hp-avail:hover{border-color:var(--accent-color);color:#fff}
+    .hp-dot{width:8px;height:8px;border-radius:50%;background:var(--accent-color);animation:hpPulse 2s infinite}
+    @keyframes hpPulse{0%{box-shadow:0 0 0 0 rgba(15,163,160,.6)}70%{box-shadow:0 0 0 9px rgba(15,163,160,0)}100%{box-shadow:0 0 0 0 rgba(15,163,160,0)}}
+    .hp-section{padding:70px 0}
+    .hp-kicker{display:block;font-size:12.5px;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent-color);font-weight:600;margin-bottom:8px}
+    .hp-h3{font-size:28px;font-weight:700;margin-bottom:14px}
+    .hp-head{text-align:center;margin-bottom:34px}
+    .hp-text{font-size:15px;line-height:1.75;opacity:.88}
+    .hp-photo{width:100%;max-width:320px;aspect-ratio:388/520;object-fit:cover;object-position:bottom;border-radius:18px}
+    .hp-card{background:#141414;border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:18px;height:100%;transition:.25s}
+    .hp-card:hover{border-color:var(--accent-color);transform:translateY(-3px)}
+    .hp-card i{font-size:24px;color:var(--accent-color)}
+    .hp-card h4{font-size:16px;font-weight:600;margin:8px 0 4px}
+    .hp-card p{font-size:13px;opacity:.75;margin:0}
+    .hp-link{display:inline-flex;gap:8px;align-items:center;margin-top:20px;font-size:14px;font-weight:600;color:var(--accent-color)}
+    .hp-link:hover{gap:12px}
+    .hp-proj{display:block;background:#141414;border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow:hidden;padding-bottom:18px;height:100%;color:inherit;transition:.25s}
+    .hp-proj:hover{border-color:var(--accent-color);transform:translateY(-4px)}
+    .hp-thumb{background:linear-gradient(135deg,#1b2224,#0e1112);height:170px;display:flex;align-items:center;justify-content:center;overflow:hidden;padding:14px}
+    .hp-thumb img{width:100%;height:100%;object-fit:contain;object-position:center}
+    .hp-proj h4{font-size:17px;font-weight:600;margin:16px 18px 4px}
+    .hp-proj p{font-size:13px;opacity:.75;margin:0 18px}
+    .hp-steps{display:flex;justify-content:space-between;gap:10px;position:relative;max-width:1000px;margin:0 auto}
+    .hp-steps::before{content:"";position:absolute;left:5%;right:5%;top:11px;height:2px;background:linear-gradient(90deg,transparent,var(--accent-color),var(--accent-color),transparent);opacity:.5}
+    .hp-step{flex:1;text-align:center;position:relative;padding-top:34px;font-size:13px}
+    .hp-step::before{content:"";position:absolute;top:4px;left:50%;transform:translateX(-50%);width:16px;height:16px;border-radius:50%;background:#000;border:2px solid var(--accent-color)}
+    .hp-step b{display:block;font-size:18px;margin-bottom:4px}
+    .hp-step span{opacity:.8;display:block;padding:0 6px}
+    .hp-step-now::before{background:var(--accent-color);animation:hpPulse 2s infinite}
+    .hp-step-now b{color:var(--accent-color)}
+    .hp-cta{text-align:center;max-width:680px;margin:0 auto;border:1px solid rgba(255,255,255,.12);border-radius:22px;padding:44px 28px;background:linear-gradient(135deg,#141414,#0d1511)}
+    .hp-cta h3{font-size:26px;font-weight:700}
+    .hp-cta p{opacity:.85;font-size:15px;margin-top:8px}
+    @media (max-width:768px){
+      .hero h2{font-size:42px}
+      .hp-steps{flex-direction:column;gap:22px;padding-left:34px;align-items:stretch}
+      .hp-steps::before{left:7px;right:auto;top:6px;bottom:6px;width:2px;height:auto;background:var(--accent-color)}
+      .hp-step{text-align:left;padding:0 0 0 12px}
+      .hp-step::before{left:-34px;top:2px;transform:none}
+    }
+  </style>
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="img/logo.png" alt=""> -->
+        <h1 class="sitename">Farah Ismahani</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="journey.html">Journey</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section dark-background">
+
+      <img src="img/frhismahani.jpg" alt="" data-aos="fade-in">
+
+      <div class="container" data-aos="zoom-out" data-aos-delay="100">
+        <h2>Farah Ismahani</h2>
+        <p>I'm a <span class="typed" data-typed-items="Project Analyst, QA Team Supervisor, Freelance Full-Stack Engineer, Cognitive Science Graduate">Project Analyst</span><span class="typed-cursor typed-cursor--blink"></span></p>
+        <div class="hp-actions">
+          <a href="journey.html" class="hp-btn">My journey <i class="bi bi-arrow-right"></i></a>
+          <a href="projects.html" class="hp-btn hp-btn-ghost">Projects</a>
+        </div>
+        <a href="contact.html" class="hp-avail"><span class="hp-dot"></span> Open to freelance: website revamp &amp; system development</a>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- Intro / What I do -->
+    <section id="intro" class="hp-section section">
+      <div class="container">
+        <div class="row gy-5 align-items-center">
+          <div class="col-lg-4 text-center" data-aos="fade-right">
+            <img src="img/farah.png" alt="Farah Ismahani" class="hp-photo">
+          </div>
+          <div class="col-lg-8" data-aos="fade-left">
+            <span class="hp-kicker">About me</span>
+            <h3 class="hp-h3">Project Analyst &amp; Freelance Full-Stack Engineer</h3>
+            <p class="hp-text">I manage technical delivery across end-to-end system development projects, supervise a QA pod of 4, and run client-facing working committees. Outside of work, I build apps in Flutter, Laravel and Firebase.</p>
+            <div class="row gy-3 mt-1">
+              <div class="col-md-4"><div class="hp-card"><i class="bi bi-kanban"></i><h4>Delivery &amp; QA</h4><p>QA supervision, vendor sourcing, stakeholder alignment.</p></div></div>
+              <div class="col-md-4"><div class="hp-card"><i class="bi bi-phone"></i><h4>Full-stack builds</h4><p>Flutter, Laravel, Firebase, MySQL and more.</p></div></div>
+              <div class="col-md-4"><div class="hp-card"><i class="bi bi-file-earmark-text"></i><h4>System analysis</h4><p>URS, UAT test cases and handover documentation.</p></div></div>
+            </div>
+            <a href="about.html" class="hp-link">More about me <i class="bi bi-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured projects -->
+    <section id="featured" class="hp-section section">
+      <div class="container">
+        <div class="hp-head" data-aos="fade-up">
+          <span class="hp-kicker">Selected work</span>
+          <h3 class="hp-h3">Featured projects</h3>
+        </div>
+        <div class="row gy-4">
+          <div class="col-md-4" data-aos="fade-up"><a class="hp-proj" href="projects.html#trombol"><div class="hp-thumb"><img src="img/projects/trombol-hq.png" alt="Trombol Paradise Beach App"></div><h4>Trombol Paradise Beach App</h4><p>Flutter + Firebase booking app with customer and admin roles.</p></a></div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="100"><a class="hp-proj" href="projects.html#museum"><div class="hp-thumb"><img src="img/projects/museum-hq.png" alt="Borneo Museum Ticketing System"></div><h4>Borneo Museum Ticketing</h4><p>Laravel + MySQL ticket booking with a secure admin panel.</p></a></div>
+          <div class="col-md-4" data-aos="fade-up" data-aos-delay="200"><a class="hp-proj" href="projects.html#matlab"><div class="hp-thumb"><img src="img/projects/matlab-hq.png" alt="MATLAB Image Processing GUI"></div><h4>MATLAB Image Processing</h4><p>Hough Transform detection and CAN deep-learning denoising GUI.</p></a></div>
+        </div>
+        <div class="text-center mt-4"><a href="projects.html" class="hp-link">See all projects <i class="bi bi-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <!-- Journey teaser -->
+    <section id="journey" class="hp-section section">
+      <div class="container">
+        <div class="hp-head" data-aos="fade-up">
+          <span class="hp-kicker">My journey</span>
+          <h3 class="hp-h3">From foundation year to project analyst</h3>
+        </div>
+        <div class="hp-steps" data-aos="fade-up">
+          <div class="hp-step"><b>2021</b><span>Foundation in Life Science</span></div>
+          <div class="hp-step"><b>2022</b><span>BSc Cognitive Science begins</span></div>
+          <div class="hp-step"><b>2024</b><span>System Analyst Intern at Mechanikos</span></div>
+          <div class="hp-step"><b>2025</b><span>Graduated from UNIMAS</span></div>
+          <div class="hp-step hp-step-now"><b>Now</b><span>Project Analyst at Mechanikos</span></div>
+        </div>
+        <div class="text-center mt-4"><a href="journey.html" class="hp-link">See the full timeline <i class="bi bi-arrow-right"></i></a></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="hp-contact" class="hp-section section">
+      <div class="container">
+        <div class="hp-cta" data-aos="fade-up">
+          <h3>Have a website revamp or system in mind?</h3>
+          <p>I take on freelance gigs alongside my full-time role. The best way to reach me is email or LinkedIn.</p>
+          <div class="hp-actions justify-content-center">
+            <a href="mailto:farahhismahani@gmail.com" class="hp-btn hp-btn-ghost"><i class="bi bi-envelope"></i> Email me</a>
+            <a href="https://www.linkedin.com/in/farah-ismahani/" target="_blank" rel="noopener" class="hp-btn hp-btn-ghost"><i class="bi bi-linkedin"></i> LinkedIn</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <h3 class="sitename">Farah Ismahani</h3>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://www.linkedin.com/in/farah-ismahani/"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/farahismahani"><i class="bi bi-github"></i></a>
+          <a href="https://pin.it/25z49n5t5"><i class="bi bi-pinterest"></i></a>
+      </div>
+      <div class="container">
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/php-email-form/validate.js"></script>
+  <script src="vendor/aos/aos.js"></script>
+  <script src="vendor/typed.js/typed.umd.js"></script>
+  <script src="vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
