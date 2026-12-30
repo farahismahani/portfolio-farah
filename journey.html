@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>My Journey</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="vendor/aos/aos.css" rel="stylesheet">
+  <link href="vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: Personal
+  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
+  * Updated: Nov 04 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+
+  <style>
+    .jr-intro{max-width:820px;margin:0 auto 50px;text-align:center}
+    .jr-intro h2{font-size:26px;font-weight:700;margin-bottom:10px}
+    .jr-intro p{font-size:15px;opacity:.88;line-height:1.75}
+    .jr-links{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}
+    .jr-links a{border:1px solid var(--accent-color);color:var(--accent-color);border-radius:50px;padding:6px 16px;font-size:13px;display:inline-flex;gap:6px;align-items:center}
+    .jr-links a:hover{background:var(--accent-color);color:#000}
+    .timeline{position:relative;max-width:1040px;margin:0 auto;padding:10px 0}
+    .timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;transform:translateX(-50%);background:linear-gradient(to bottom,transparent,var(--accent-color) 6%,var(--accent-color) 94%,transparent);opacity:.55}
+    .tl-item{position:relative;width:50%;padding:0 46px 46px 0}
+    .tl-item.tl-right{margin-left:50%;padding:0 0 46px 46px}
+    .tl-dot{position:absolute;top:22px;right:-19px;width:38px;height:38px;border-radius:50%;background:#000;border:2px solid var(--accent-color);color:var(--accent-color);display:flex;align-items:center;justify-content:center;font-size:17px;z-index:2}
+    .tl-item.tl-right .tl-dot{right:auto;left:-19px}
+    .tl-now .tl-dot{background:var(--accent-color);color:#000;animation:tlpulse 2s infinite}
+    @keyframes tlpulse{0%{box-shadow:0 0 0 0 rgba(15,163,160,.55)}70%{box-shadow:0 0 0 14px rgba(15,163,160,0)}100%{box-shadow:0 0 0 0 rgba(15,163,160,0)}}
+    .tl-card{background:#141414;border:1px solid rgba(255,255,255,.1);border-radius:16px;overflow:hidden;transition:transform .25s,border-color .25s}
+    .tl-card:hover{transform:translateY(-4px);border-color:var(--accent-color)}
+    .tl-photo{position:relative;height:190px;background:linear-gradient(135deg,#1f2b24,#10161a);display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.18);font-size:42px}
+    .tl-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .tl-tag{position:absolute;left:14px;top:14px;background:rgba(0,0,0,.65);backdrop-filter:blur(4px);color:var(--accent-color);font-size:11px;font-weight:600;letter-spacing:.8px;text-transform:uppercase;padding:4px 11px;border-radius:50px}
+    .tl-body{padding:18px 20px 20px}
+    .tl-date{font-size:12.5px;color:var(--accent-color);font-weight:600;letter-spacing:.4px}
+    .tl-body h4{font-size:19px;font-weight:700;margin:4px 0 2px}
+    .tl-org{font-size:13px;opacity:.7;margin-bottom:10px;font-style:italic}
+    .tl-body ul{padding-left:18px;margin:0 0 12px;font-size:13.5px;line-height:1.6}
+    .tl-body li{margin-bottom:4px}
+    .tl-chips{display:flex;flex-wrap:wrap;gap:6px}
+    .tl-chip{font-size:11.5px;padding:3px 11px;border-radius:50px;background:rgba(15,163,160,.12);color:var(--accent-color);border:1px solid rgba(15,163,160,.35)}
+    .tl-link{display:inline-flex;gap:6px;align-items:center;margin-top:12px;font-size:13px;font-weight:600}
+    .tl-end{text-align:center;margin-top:6px}
+    .tl-end a{display:inline-flex;gap:8px;align-items:center;background:var(--accent-color);color:#000;border-radius:50px;padding:9px 22px;font-weight:600;font-size:14px}
+    @media (max-width:768px){
+      .timeline::before{left:19px}
+      .tl-item,.tl-item.tl-right{width:100%;margin-left:0;padding:0 0 34px 54px}
+      .tl-dot,.tl-item.tl-right .tl-dot{left:0;right:auto}
+    }
+    .tl-gallery .swiper{position:absolute;inset:0;width:100%;height:100%}
+    .tl-gallery .swiper-slide img{width:100%;height:100%;object-fit:cover;position:static}
+    .tl-gallery .swiper-pagination{bottom:8px}
+    .tl-gallery .swiper-pagination-bullet{background:#fff;opacity:.55}
+    .tl-gallery .swiper-pagination-bullet-active{background:var(--accent-color);opacity:1}
+    .tl-gallery .tl-tag{z-index:5}
+    .tl-quote{margin:0 0 12px;padding:8px 14px;border-left:3px solid var(--accent-color);font-size:13px;font-style:italic;opacity:.9;line-height:1.6}
+  </style>
+</head>
+
+<body class="resume-page">
+
+  <header id="header" class="header d-flex align-items-center fixed-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="img/logo.png" alt=""> -->
+        <h1 class="sitename">Farah Ismahani</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="resume.html">Resume</a></li>
+          <li><a href="journey.html" class="active">Journey</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row d-flex justify-content-center text-center">
+            <div class="col-lg-8">
+              <h1>My Journey</h1>
+              <p class="mb-0"> Once I set my mind into something, the path will eventually cleared.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <nav class="breadcrumbs">
+        <div class="container">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li class="current">Journey</li>
+          </ol>
+        </div>
+      </nav>
+    </div><!-- End Page Title -->
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section">
+
+      <div class="container">
+
+        <div class="timeline">
+
+        <div class="tl-item tl-left" data-aos="fade-up">
+          <span class="tl-dot"><i class="bi bi-mortarboard"></i></span>
+          <div class="tl-card">
+            <div class="tl-photo tl-gallery">
+                <div class="swiper init-swiper">
+                <script type="application/json" class="swiper-config">{"loop": true, "speed": 600, "autoplay": {"delay": 5000, "disableOnInteraction": false}, "slidesPerView": 1, "pagination": {"el": ".swiper-pagination", "type": "bullets", "clickable": true}}</script>
+                <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/journey/foundation-1.jpg" alt="Foundation batch group photo at the UNIMAS Centre for Pre-University Studies" style="object-position:center 55%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/foundation-2.jpg" alt="Appreciation Night, Serenade de Viva la Vida" style="object-position:center" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/foundation-3.jpg" alt="Friends in lab coats during foundation lab sessions" style="object-position:center 22%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/foundation-4.jpg" alt="Test tubes during a foundation chemistry practical" style="object-position:center 28%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/foundation-5.jpg" alt="Foundation lab practical in session" style="object-position:center" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/foundation-7.jpg" alt="Biology practical in the foundation lab" style="object-position:center 40%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/foundation-6.jpg" alt="Malam Silang Budaya cultural night performance" style="object-position:center" loading="lazy"></div>
+                </div>
+                  <div class="swiper-pagination"></div>
+                </div>
+                <span class="tl-tag">Education</span>
+              </div>
+            <div class="tl-body">
+              <span class="tl-date">Aug 2021 &ndash; Jun 2022</span>
+              <h4>Foundation in Life Science</h4>
+              <p class="tl-org">University Malaysia Sarawak (UNIMAS)</p>
+              <ul><li>Developed foundational academic skills in teamwork, reporting, and structured coursework execution.</li></ul>
+              <div class="tl-chips"></div>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right" data-aos="fade-up">
+          <span class="tl-dot"><i class="bi bi-mortarboard-fill"></i></span>
+          <div class="tl-card">
+            <div class="tl-photo tl-gallery">
+              <div class="swiper init-swiper">
+                <script type="application/json" class="swiper-config">{"loop": true, "speed": 600, "autoplay": {"delay": 5000, "disableOnInteraction": false}, "slidesPerView": 1, "pagination": {"el": ".swiper-pagination", "type": "bullets", "clickable": true}}</script>
+                <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/journey/fyp-1.jpg" alt="Presenting the CookEasy final year project poster" style="object-position:center 30%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/degree-1.jpg" alt="Office Automation Systems class in the computer lab" style="object-position:center 40%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/degree-2.jpg" alt="Cognitive Science cohort group photo on the UNIMAS steps" style="object-position:center 55%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/degree-4.jpg" alt="Exam hall at UNIMAS" style="object-position:center 60%" loading="lazy"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+              <span class="tl-tag">Education</span>
+            </div>
+            <div class="tl-body">
+              <span class="tl-date">Oct 2022 &ndash; Jul 2025</span>
+              <h4>BSc in Cognitive Science</h4>
+              <p class="tl-org">University Malaysia Sarawak (UNIMAS)</p>
+              <ul><li>Coursework: System Analysis &amp; Design, Database Management, Human-Computer Interaction, Web Programming, Mobile Computing.</li><li>Built CookEasy (final year project), Trombol Paradise Beach App, Borneo Museum Ticketing System and FCSHDscape.</li></ul>
+              <blockquote class="tl-quote">Wrapped my final year project presentation with CookEasy &mdash; a Flutter app that helps non-verbal learners build cooking skills at home using PECS visuals, step-by-step routines and caregiver-friendly tools. Fully open-source and assistive-tech focused.</blockquote>
+              <div class="tl-chips"><span class="tl-chip">Flutter</span><span class="tl-chip">Laravel</span><span class="tl-chip">Firebase</span><span class="tl-chip">MySQL</span></div>
+              <a class="tl-link" href="projects.html">See the projects <i class="bi bi-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-left" data-aos="fade-up">
+          <span class="tl-dot"><i class="bi bi-pc-display"></i></span>
+          <div class="tl-card">
+            <div class="tl-photo tl-gallery">
+              <div class="swiper init-swiper">
+                <script type="application/json" class="swiper-config">{"loop": true, "speed": 600, "autoplay": {"delay": 5000, "disableOnInteraction": false}, "slidesPerView": 1, "pagination": {"el": ".swiper-pagination", "type": "bullets", "clickable": true}}</script>
+                <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/journey/intern-1.jpg" alt="Mechanikos office entrance" style="object-position:center 40%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/intern-2.jpg" alt="Team dinner with the Mechanikos crew" style="object-position:center" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/intern-3.jpg" alt="Office Olympic winners slide at a company event" style="object-position:center" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/intern-4.jpg" alt="Team photo shared on the company workspace" style="object-position:center 60%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/intern-5.jpg" alt="Notebook and sticky notes next to a laptop at my desk" style="object-position:center 60%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/intern-6.jpg" alt="The Mechanikos team celebrating together in the office" style="object-position:center 55%" loading="lazy"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+              <span class="tl-tag">Work</span>
+            </div>
+            <div class="tl-body">
+              <span class="tl-date">Jul &ndash; Oct 2024</span>
+              <h4>System Analyst Intern</h4>
+              <p class="tl-org"><a href="https://www.linkedin.com/company/mechanikos/" target="_blank" rel="noopener">Mechanikos Sdn Bhd</a></p>
+              <ul><li>Refined URS and developed UAT test cases for DELIMaFlix and PAYU (Telekom Malaysia).</li><li>Assisted PMO in compiling documentation for the DELIMa 3.0 Tender Submission.</li><li>Led the localization of 8,000+ Malay terms for Metabase&rsquo;s global release.</li><li>Optimized metadata for the MARC Website Revamp to strengthen SEO and discoverability.</li><li>Coordinated across cross-functional teams and vendors for DELIMaFlix.</li></ul>
+              <blockquote class="tl-quote">More than anything, I gained a team that made work actually fun &mdash; from my first company dinner to a farewell send-off, it was about the connections made along the way. The internship even turned into freelancing with the team.</blockquote>
+              <div class="tl-chips"><span class="tl-chip">URS</span><span class="tl-chip">UAT</span><span class="tl-chip">PMO</span><span class="tl-chip">Localization</span><span class="tl-chip">SEO</span></div>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right" data-aos="fade-up">
+          <span class="tl-dot"><i class="bi bi-easel"></i></span>
+          <div class="tl-card">
+            <div class="tl-photo tl-gallery">
+              <div class="swiper init-swiper">
+                <script type="application/json" class="swiper-config">{"loop": true, "speed": 600, "autoplay": {"delay": 4500, "disableOnInteraction": false}, "slidesPerView": 1, "pagination": {"el": ".swiper-pagination", "type": "bullets", "clickable": true}}</script>
+                <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/journey/lab-1.jpg" alt="Lab week 03 slides on the projector" style="object-position:center 60%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/lab-2.jpg" alt="Students in the C++ lab session" style="object-position:center" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/lab-3.jpg" alt="C++ lab in progress" style="object-position:center" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/lab-4.jpg" alt="Handmade gift from my students" style="object-position:center 62%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/lab-5.jpg" alt="Students working in the computer lab during a session" style="object-position:center 45%" loading="lazy"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+              <span class="tl-tag">Teaching</span>
+            </div>
+            <div class="tl-body">
+              <span class="tl-date">Oct 2024 &ndash; Feb 2025</span>
+              <h4>Lab Demonstrator</h4>
+              <p class="tl-org">UNIMAS</p>
+              <ul><li>Led C++ programming lab sessions, guiding students through fundamental concepts and strengthening their problem-solving skills.</li></ul>
+              <blockquote class="tl-quote">From debugging loops that refused to behave to watching students go from &ldquo;Huh?&rdquo; to &ldquo;Ohhh, I got it!&rdquo; &mdash; I probably learned just as much as my students did. They even surprised me with a handmade gift and a handwritten letter at the end of the semester.</blockquote>
+              <div class="tl-chips"><span class="tl-chip">C++</span></div>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-left" data-aos="fade-up">
+          <span class="tl-dot"><i class="bi bi-laptop"></i></span>
+          <div class="tl-card">
+            <div class="tl-photo tl-gallery">
+                <div class="swiper init-swiper">
+                <script type="application/json" class="swiper-config">{"loop": true, "speed": 600, "autoplay": {"delay": 5000, "disableOnInteraction": false}, "slidesPerView": 1, "pagination": {"el": ".swiper-pagination", "type": "bullets", "clickable": true}}</script>
+                <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/journey/freelance-1.jpg" alt="My desk setup at night with an ERD and data flow diagram open" style="object-position:center 40%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/freelance-3.jpg" alt="Working remotely from a cafe with an iced cappuccino" style="object-position:center 45%" loading="lazy"></div>
+                </div>
+                  <div class="swiper-pagination"></div>
+                </div>
+                <span class="tl-tag">Freelance</span>
+              </div>
+            <div class="tl-body">
+              <span class="tl-date">Oct 2024 &ndash; Jul 2025</span>
+              <h4>Junior System Analyst (Freelance)</h4>
+              <p class="tl-org">Mechanikos Sdn Bhd</p>
+              <ul><li>Managed end-to-end data migration and system integration for DELIMaFlix CO5, improving data accessibility and automation workflows.</li></ul>
+              <div class="tl-chips"><span class="tl-chip">Data migration</span><span class="tl-chip">System integration</span></div>
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right" data-aos="fade-up">
+          <span class="tl-dot"><i class="bi bi-award"></i></span>
+          <div class="tl-card">
+            <div class="tl-photo tl-gallery">
+              <div class="swiper init-swiper">
+                <script type="application/json" class="swiper-config">{"loop": true, "speed": 600, "autoplay": {"delay": 5000, "disableOnInteraction": false}, "slidesPerView": 1, "pagination": {"el": ".swiper-pagination", "type": "bullets", "clickable": true}}</script>
+                <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/journey/grad-1.jpg" alt="Graduation portrait at UNIMAS 29th Convocation" style="object-position:center 22%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/grad-2.jpg" alt="Convocation ceremony stage" style="object-position:center" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/grad-3.jpg" alt="Graduation day through the photographer&rsquo;s camera" style="object-position:center 70%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/grad-5.jpg" alt="Graduation night with friends in gowns at UNIMAS" style="object-position:center 35%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/grad-6.jpg" alt="Graduation cap, tassel and gown detail" style="object-position:center" loading="lazy"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+              </div>
+              <span class="tl-tag">Milestone</span>
+            </div>
+            <div class="tl-body">
+              <span class="tl-date">6 Nov 2025</span>
+              <h4>Graduation</h4>
+              <p class="tl-org">UNIMAS &middot; 29th Convocation</p>
+              <ul><li>Graduated with a BSc in Cognitive Science after four years at UNIMAS: one year of foundation and three years of degree.</li></ul>
+              <blockquote class="tl-quote">Closing this chapter feels strange in the best way, like a project finally reaching sign-off after 37 revisions. Bumi Kenyalang really does something to you. See you when I see you, Kenyalang.</blockquote>
+              <div class="tl-chips"><span class="tl-chip">Class of 2025</span><span class="tl-chip">Bumi Kenyalang</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-left tl-now" data-aos="fade-up">
+          <span class="tl-dot"><i class="bi bi-rocket-takeoff"></i></span>
+          <div class="tl-card">
+            <div class="tl-photo tl-gallery">
+                <div class="swiper init-swiper">
+                <script type="application/json" class="swiper-config">{"loop": true, "speed": 600, "autoplay": {"delay": 5000, "disableOnInteraction": false}, "slidesPerView": 1, "pagination": {"el": ".swiper-pagination", "type": "bullets", "clickable": true}}</script>
+                <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="img/journey/project-analyst-1.jpg" alt="Working on a laptop in a shared workspace" style="object-position:center 35%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/project-analyst-2.jpg" alt="Laptop showing a team photo during a workspace meeting" style="object-position:center 40%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/project-analyst-3.jpg" alt="Leading a training and workshop session for system users" style="object-position:center 50%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/project-analyst-4.jpg" alt="Project team group photo after a working session" style="object-position:center 40%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/project-analyst-5.jpg" alt="Working committee meeting in a boardroom" style="object-position:center 55%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/project-analyst-6.jpg" alt="Project meeting with stakeholders around a long table" style="object-position:center 55%" loading="lazy"></div>
+                <div class="swiper-slide"><img src="img/journey/project-analyst-7.jpg" alt="Stakeholder meeting with remote attendees on screen" style="object-position:center 55%" loading="lazy"></div>
+                </div>
+                  <div class="swiper-pagination"></div>
+                </div>
+                <span class="tl-tag">Now</span>
+              </div>
+            <div class="tl-body">
+              <span class="tl-date">Aug 2025 &ndash; Present</span>
+              <h4>Project Analyst</h4>
+              <p class="tl-org">Mechanikos Sdn Bhd</p>
+              <ul><li>Supervise a QA pod of 4 direct reports (2 contract QA engineers and 2 interns) since onboarding the first intern in March 2026.</li><li>Oversee testing progress across the wider vendor QA pod and additional interns to keep deliveries and deployment timelines on track.</li><li>Run client-facing working committees across business stakeholders, solution architects, tech leads, scrum masters, and engineering teams.</li><li>Handle vendor sourcing, international vendor meetings, and project kickoffs.</li><li>Track progress, dependencies, and risks while supporting infrastructure configuration, deployment preparation, and delivery documentation.</li></ul>
+              <div class="tl-chips"><span class="tl-chip">QA supervision</span><span class="tl-chip">Stakeholder management</span><span class="tl-chip">Vendor sourcing</span><span class="tl-chip">Delivery</span></div>
+              
+            </div>
+          </div>
+        </div>
+
+        </div>
+
+        <div class="tl-end" data-aos="fade-up">
+          <a href="projects.html"><i class="bi bi-images"></i> Preview my projects</a>
+        <a href="resume.html" style="background:transparent;border:1px solid var(--accent-color);color:var(--accent-color);margin-left:8px"><i class="bi bi-file-earmark-person"></i> View my resume</a>
+        </div>
+
+      </div>
+
+    </section><!-- /Resume Section -->
+
+  </main>
+
+  <footer id="footer" class="footer dark-background">
+    <div class="container">
+      <h3 class="sitename">Farah Ismahani</h3>
+      <div class="social-links d-flex justify-content-center">
+        <a href="https://www.linkedin.com/in/farah-ismahani/"><i class="bi bi-linkedin"></i></a>
+          <a href="https://github.com/farahismahani"><i class="bi bi-github"></i></a>
+          <a href="https://pin.it/25z49n5t5"><i class="bi bi-pinterest"></i></a>
+      </div>
+      <div class="container">
+        <div class="credits">
+          <!-- All the links in the footer should remain intact. -->
+          <!-- You can delete the links only if you've purchased the pro version. -->
+          <!-- Licensing information: https://bootstrapmade.com/license/ -->
+          <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+          Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="vendor/php-email-form/validate.js"></script>
+  <script src="vendor/aos/aos.js"></script>
+  <script src="vendor/typed.js/typed.umd.js"></script>
+  <script src="vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="vendor/waypoints/noframework.waypoints.js"></script>
+  <script src="vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="js/main.js"></script>
+
+</body>
+
+</html>
